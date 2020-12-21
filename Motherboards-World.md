@@ -1,0 +1,23 @@
+Motherboards are perhaps one of the most integral components of a computer system. Their job is to interface with the main board of the computer. Motherboards have their own function and they form an integral part of a computer. They play a major role in the operation of the computer and form a very crucial part in the data storage. [MotherboardsWorld](https://motherboardsworld.com/) also provide slots for PCI and AGP cards, and they are usually expandable.
+
+Motherboards play a major role in the configuration of the computer and they determine the working power and speed of the computer. The different types of motherboards that are available in the market vary in terms of the number of ports, their design, pins, chaplets and so on. There are some motherboards that are classified as the bridge board that is used to connect a printer to a computer. These motherboards enable the two devices to share the same port, or they can be connected via an extra port.
+
+There are various types of motherboards available in the market and all the varieties are categorized according to the number of ports and the layout of the slots. There are specific motherboards that are manufactured for specific computer models. Motherboards are categorized as desktop boards that can easily fit into a laptop or a desktop. Laptop manufacturers sometimes use a different type of motherboard for their laptops than they do for their desktops.
+
+Motherboards are available for sale in many places in the world today and one can easily purchase a computer with a motherboard that fits their requirements. The price of the motherboard depends on the specifications and brand. Motherboards are usually one of the most expensive components of a computer and they are very essential for proper functioning of the computer.
+
+It is always advisable to purchase a high quality motherboard. Motherboards are one of the most important parts of a computer and their selection greatly affects the performance of the computer. A motherboard is often categorized according to its use. For example, a desktop motherboard is much more powerful than a laptop motherboard. Desktop motherboards are also available for the lower budget users.
+
+One can also purchase an unlocked motherboard that has been made available for customers. This allows the user to replace the existing hardware with newer, but old technology. Sometimes, motherboards are locked so that one has to have specific software installed to access the BIOS. This holds true for many motherboards in the world today.
+
+Motherboards vary in size and length and some of them are more than 10 inches in size. Some of the older motherboards were quite large and took up a lot of space. However, today's motherboards have come down in size and are much more manageable. They are also much more secure than the older motherboards and provide a lot of extra security.
+
+Motherboards come with the basic features such as the serial port for connecting the computer to a printer or scanner. The serial port is very necessary for any printer that requires communicating directly with the printer. A USB port is often provided to allow the user to connect the computer to other peripheral devices such as scanners as well as mobile phones. A mouse is often added for the convenience of using the mouse rather than the keyboard.
+
+The most common type of computer motherboards is the ATX form factor. These motherboards are the most popular due to their compatibility with many standard computers. Square tubing called jacketed cables are used on the motherboard to connect it to the external components. The standard type of motherboards often have two to three ports to other motherboards have as many as six. External devices such as DVD players and wireless printers usually need additional connections.
+
+Many older computers do not have slots for CD drives and this makes it impossible to add a CD drive to the motherboard. Motherboards can also support Compact Flash cards which can help the user to store large amounts of data. Most motherboards will also have slots for expansion cards, which can be added to extend the number of programs that can run on the computer at one time. Many of these motherboards have built-in firewalls to protect the computer from viruses.
+
+In order to get an accurate picture of the dimensions of your motherboard you can use some standard programs such as CPU-Z or motherboard edition. These programs will display the information in inches or in length. It is important to take care when moving the computer due to the heat. Some of the newer motherboards have built in firewalls which will prevent the computer from being destroyed by viruses.
+
+ 
